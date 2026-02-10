@@ -1,0 +1,8 @@
+[console_scripts]
+box_spawner = drone_square.box_spawner:main
+orange_mission = drone_square.orange_mission:main
+pylon_spawner = drone_square.pylon_spawner:main
+red_stop = drone_square.red_stop:main
+square_flight = drone_square.square_flight:main
+wait_for_space = drone_square.wait_for_space:main
+

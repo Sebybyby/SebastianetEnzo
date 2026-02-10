@@ -1,0 +1,394 @@
+[0.173s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.173s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7efe62674790>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7efe62674220>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7efe62674220>>)
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.382s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.382s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/seatech/projet_drone'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.382s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['ignore', 'ignore_ament_install']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'ignore'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'ros'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['cmake', 'python']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'cmake'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'python'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extensions ['python_setup_py']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing) by extension 'python_setup_py'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extensions ['ignore', 'ignore_ament_install']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extension 'ignore'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extension 'colcon_meta'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extensions ['ros']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control) by extension 'ros'
+[0.402s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control' with type 'ros.ament_python' and name 'camera_control'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'ignore_ament_install'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'ros'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['cmake', 'python']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'cmake'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'python'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extensions ['python_setup_py']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/doc) by extension 'python_setup_py'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extensions ['ignore', 'ignore_ament_install']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extension 'ignore'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extension 'ignore_ament_install'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extensions ['colcon_pkg']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extension 'colcon_pkg'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extensions ['colcon_meta']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extension 'colcon_meta'
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extensions ['ros']
+[0.403s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber) by extension 'ros'
+[0.404s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber' with type 'ros.ament_python' and name 'image_subscriber'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extension 'ignore'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extension 'ignore_ament_install'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extensions ['colcon_pkg']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extension 'colcon_pkg'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extensions ['colcon_meta']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extension 'colcon_meta'
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extensions ['ros']
+[0.404s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup) by extension 'ros'
+[0.405s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup' with type 'ros.ament_python' and name 'sjtu_drone_bringup'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extensions ['ignore', 'ignore_ament_install']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extension 'ignore'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extensions ['colcon_pkg']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extension 'colcon_pkg'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extensions ['colcon_meta']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extension 'colcon_meta'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extensions ['ros']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description) by extension 'ros'
+[0.407s] DEBUG:colcon.colcon_core.package_identification:Package 'src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description' with type 'ros.ament_cmake' and name 'sjtu_drone_description'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extensions ['ignore', 'ignore_ament_install']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extension 'ignore'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extension 'ignore_ament_install'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extensions ['colcon_pkg']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extension 'colcon_pkg'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extensions ['colcon_meta']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extension 'colcon_meta'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extensions ['ros']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_square) by extension 'ros'
+[0.409s] DEBUG:colcon.colcon_core.package_identification:Package 'src/drone_square' with type 'ros.ament_python' and name 'drone_square'
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.409s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.467s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.467s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.474s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 284 installed packages in /opt/ros/humble
+[0.475s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_args' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_target' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.518s] Level 5:colcon.colcon_core.verb:set package 'camera_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.519s] DEBUG:colcon.colcon_core.verb:Building package 'camera_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seatech/projet_drone/build/camera_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seatech/projet_drone/install/camera_control', 'merge_install': False, 'path': '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control', 'symlink_install': True, 'test_result_base': None}
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_args' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_target' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_clean_cache' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_clean_first' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'cmake_force_configure' from command line to 'False'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'ament_cmake_args' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'catkin_cmake_args' from command line to 'None'
+[0.519s] Level 5:colcon.colcon_core.verb:set package 'drone_square' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.519s] DEBUG:colcon.colcon_core.verb:Building package 'drone_square' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seatech/projet_drone/build/drone_square', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seatech/projet_drone/install/drone_square', 'merge_install': False, 'path': '/home/seatech/projet_drone/src/drone_square', 'symlink_install': True, 'test_result_base': None}
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_args' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_target' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_clean_cache' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_clean_first' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'cmake_force_configure' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'ament_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'catkin_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'image_subscriber' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.521s] DEBUG:colcon.colcon_core.verb:Building package 'image_subscriber' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seatech/projet_drone/build/image_subscriber', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seatech/projet_drone/install/image_subscriber', 'merge_install': False, 'path': '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber', 'symlink_install': True, 'test_result_base': None}
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_target' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.521s] DEBUG:colcon.colcon_core.verb:Building package 'sjtu_drone_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seatech/projet_drone/build/sjtu_drone_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seatech/projet_drone/install/sjtu_drone_bringup', 'merge_install': False, 'path': '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_target' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.522s] Level 5:colcon.colcon_core.verb:set package 'sjtu_drone_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.522s] DEBUG:colcon.colcon_core.verb:Building package 'sjtu_drone_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/seatech/projet_drone/build/sjtu_drone_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/seatech/projet_drone/install/sjtu_drone_description', 'merge_install': False, 'path': '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description', 'symlink_install': True, 'test_result_base': None}
+[0.522s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.524s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.526s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control' with build type 'ament_python'
+[0.526s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_control', 'ament_prefix_path')
+[0.537s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/ament_prefix_path.ps1'
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/ament_prefix_path.dsv'
+[0.539s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/ament_prefix_path.sh'
+[0.541s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.541s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.545s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seatech/projet_drone/src/drone_square' with build type 'ament_python'
+[0.545s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_square', 'ament_prefix_path')
+[0.545s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/ament_prefix_path.ps1'
+[0.545s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/ament_prefix_path.dsv'
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/ament_prefix_path.sh'
+[0.546s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.546s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.549s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber' with build type 'ament_python'
+[0.549s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_subscriber', 'ament_prefix_path')
+[0.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/ament_prefix_path.ps1'
+[0.550s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/ament_prefix_path.dsv'
+[0.550s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/ament_prefix_path.sh'
+[0.550s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.550s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.553s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup' with build type 'ament_python'
+[0.553s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_bringup', 'ament_prefix_path')
+[0.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/ament_prefix_path.ps1'
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/ament_prefix_path.dsv'
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/ament_prefix_path.sh'
+[0.554s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.555s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.786s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control'
+[0.786s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.786s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.008s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seatech/projet_drone/src/drone_square'
+[1.008s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.008s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.213s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber'
+[1.214s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.214s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.436s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_bringup'
+[1.436s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.436s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.843s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/drone_square': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/drone_square/build --no-deps symlink_data
+[1.878s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/camera_control': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/camera_control/build --no-deps symlink_data
+[1.890s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/image_subscriber': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/image_subscriber/build --no-deps symlink_data
+[1.903s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_bringup': PYTHONPATH=/home/seatech/projet_drone/build/sjtu_drone_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/sjtu_drone_bringup/build --no-deps symlink_data
+[2.302s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_subscriber', 'pythonpath_develop')
+[2.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/image_subscriber/share/image_subscriber/hook/pythonpath_develop.ps1'
+[2.304s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/image_subscriber' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/image_subscriber/build --no-deps symlink_data
+[2.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/build/image_subscriber/share/image_subscriber/hook/pythonpath_develop.dsv'
+[2.305s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/image_subscriber/share/image_subscriber/hook/pythonpath_develop.sh'
+[2.318s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber' for CMake module files
+[2.318s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber' for CMake config files
+[2.319s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber/lib'
+[2.319s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber/bin'
+[2.319s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber/lib/pkgconfig/image_subscriber.pc'
+[2.319s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages'
+[2.319s] Level 1:colcon.colcon_core.shell:create_environment_hook('image_subscriber', 'pythonpath')
+[2.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/pythonpath.ps1'
+[2.322s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/pythonpath.dsv'
+[2.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/hook/pythonpath.sh'
+[2.323s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/image_subscriber/bin'
+[2.323s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(image_subscriber)
+[2.324s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/package.ps1'
+[2.326s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/package.dsv'
+[2.327s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/package.sh'
+[2.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/package.bash'
+[2.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/package.zsh'
+[2.332s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/image_subscriber/share/colcon-core/packages/image_subscriber)
+[2.333s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description' with build type 'ament_cmake'
+[2.333s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description'
+[2.333s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.334s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.339s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_control', 'pythonpath_develop')
+[2.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/camera_control/share/camera_control/hook/pythonpath_develop.ps1'
+[2.340s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/camera_control' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/camera_control/build --no-deps symlink_data
+[2.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/build/camera_control/share/camera_control/hook/pythonpath_develop.dsv'
+[2.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/camera_control/share/camera_control/hook/pythonpath_develop.sh'
+[2.341s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control' for CMake module files
+[2.342s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control' for CMake config files
+[2.342s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control/lib'
+[2.342s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control/bin'
+[2.342s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control/lib/pkgconfig/camera_control.pc'
+[2.343s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages'
+[2.343s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_control', 'pythonpath')
+[2.343s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/pythonpath.ps1'
+[2.344s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/pythonpath.dsv'
+[2.344s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/camera_control/share/camera_control/hook/pythonpath.sh'
+[2.345s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/camera_control/bin'
+[2.345s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(camera_control)
+[2.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/camera_control/share/camera_control/package.ps1'
+[2.347s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/camera_control/share/camera_control/package.dsv'
+[2.350s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/camera_control/share/camera_control/package.sh'
+[2.351s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/camera_control/share/camera_control/package.bash'
+[2.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/camera_control/share/camera_control/package.zsh'
+[2.353s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/camera_control/share/colcon-core/packages/camera_control)
+[2.356s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_square', 'pythonpath_develop')
+[2.356s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/drone_square/share/drone_square/hook/pythonpath_develop.ps1'
+[2.357s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/drone_square' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/drone_square/build --no-deps symlink_data
+[2.357s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/build/drone_square/share/drone_square/hook/pythonpath_develop.dsv'
+[2.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/drone_square/share/drone_square/hook/pythonpath_develop.sh'
+[2.358s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square' for CMake module files
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square' for CMake config files
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square/lib'
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square/bin'
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square/lib/pkgconfig/drone_square.pc'
+[2.359s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages'
+[2.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_square', 'pythonpath')
+[2.360s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/pythonpath.ps1'
+[2.360s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/pythonpath.dsv'
+[2.360s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/drone_square/share/drone_square/hook/pythonpath.sh'
+[2.361s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/drone_square/bin'
+[2.361s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(drone_square)
+[2.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/drone_square/share/drone_square/package.ps1'
+[2.362s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/drone_square/share/drone_square/package.dsv'
+[2.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/drone_square/share/drone_square/package.sh'
+[2.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/drone_square/share/drone_square/package.bash'
+[2.363s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/drone_square/share/drone_square/package.zsh'
+[2.363s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/drone_square/share/colcon-core/packages/drone_square)
+[2.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seatech/projet_drone/install/sjtu_drone_description
+[2.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_bringup', 'pythonpath_develop')
+[2.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath_develop.ps1'
+[2.371s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_bringup' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/sjtu_drone_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/sjtu_drone_bringup/build --no-deps symlink_data
+[2.373s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/build/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath_develop.dsv'
+[2.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/build/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath_develop.sh'
+[2.374s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup' for CMake module files
+[2.375s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup' for CMake config files
+[2.376s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup/lib'
+[2.376s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup/bin'
+[2.376s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/pkgconfig/sjtu_drone_bringup.pc'
+[2.376s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages'
+[2.376s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_bringup', 'pythonpath')
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath.ps1'
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath.dsv'
+[2.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/hook/pythonpath.sh'
+[2.378s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_bringup/bin'
+[2.378s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sjtu_drone_bringup)
+[2.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/package.ps1'
+[2.380s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/package.dsv'
+[2.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/package.sh'
+[2.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/package.bash'
+[2.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/package.zsh'
+[2.382s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/sjtu_drone_bringup/share/colcon-core/packages/sjtu_drone_bringup)
+[6.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seatech/projet_drone/install/sjtu_drone_description
+[6.205s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seatech/projet_drone/build/sjtu_drone_description -- -j4 -l4
+[42.534s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seatech/projet_drone/build/sjtu_drone_description -- -j4 -l4
+[42.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seatech/projet_drone/build/sjtu_drone_description
+[42.909s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sjtu_drone_description)
+[42.910s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description' for CMake module files
+[42.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seatech/projet_drone/build/sjtu_drone_description
+[42.911s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description' for CMake config files
+[42.911s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_description', 'cmake_prefix_path')
+[42.911s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.ps1'
+[42.911s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.dsv'
+[42.912s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.sh'
+[42.912s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib'
+[42.912s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_description', 'ld_library_path_lib')
+[42.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.ps1'
+[42.913s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.dsv'
+[42.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.sh'
+[42.913s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/bin'
+[42.913s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib/pkgconfig/sjtu_drone_description.pc'
+[42.914s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib/python3.10/site-packages'
+[42.914s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/bin'
+[42.914s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.ps1'
+[42.915s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.dsv'
+[42.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.sh'
+[42.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.bash'
+[42.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.zsh'
+[42.917s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/sjtu_drone_description/share/colcon-core/packages/sjtu_drone_description)
+[42.917s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sjtu_drone_description)
+[42.918s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description' for CMake module files
+[42.918s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description' for CMake config files
+[42.918s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_description', 'cmake_prefix_path')
+[42.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.ps1'
+[42.919s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.dsv'
+[42.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/cmake_prefix_path.sh'
+[42.920s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib'
+[42.920s] Level 1:colcon.colcon_core.shell:create_environment_hook('sjtu_drone_description', 'ld_library_path_lib')
+[42.920s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.ps1'
+[42.921s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.dsv'
+[42.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/hook/ld_library_path_lib.sh'
+[42.922s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/bin'
+[42.922s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib/pkgconfig/sjtu_drone_description.pc'
+[42.923s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/lib/python3.10/site-packages'
+[42.923s] Level 1:colcon.colcon_core.environment:checking '/home/seatech/projet_drone/install/sjtu_drone_description/bin'
+[42.924s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.ps1'
+[42.924s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.dsv'
+[42.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.sh'
+[42.925s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.bash'
+[42.926s] INFO:colcon.colcon_core.shell:Creating package script '/home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.zsh'
+[42.927s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/seatech/projet_drone/install/sjtu_drone_description/share/colcon-core/packages/sjtu_drone_description)
+[42.927s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[42.928s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[42.928s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[42.928s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[42.947s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[42.947s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[42.947s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[43.026s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[43.027s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seatech/projet_drone/install/local_setup.ps1'
+[43.029s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/seatech/projet_drone/install/_local_setup_util_ps1.py'
+[43.031s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seatech/projet_drone/install/setup.ps1'
+[43.032s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seatech/projet_drone/install/local_setup.sh'
+[43.033s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/seatech/projet_drone/install/_local_setup_util_sh.py'
+[43.034s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seatech/projet_drone/install/setup.sh'
+[43.036s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seatech/projet_drone/install/local_setup.bash'
+[43.037s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seatech/projet_drone/install/setup.bash'
+[43.038s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/seatech/projet_drone/install/local_setup.zsh'
+[43.040s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/seatech/projet_drone/install/setup.zsh'

@@ -1,0 +1,20 @@
+[1.216s] Invoking command in '/home/seatech/projet_drone/build/camera_control': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/camera_control/build --no-deps symlink_data
+[1.407s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.407s]   warnings.warn(
+[1.434s] running develop
+[1.582s] running egg_info
+[1.582s] writing camera_control.egg-info/PKG-INFO
+[1.584s] writing dependency_links to camera_control.egg-info/dependency_links.txt
+[1.584s] writing entry points to camera_control.egg-info/entry_points.txt
+[1.584s] writing requirements to camera_control.egg-info/requires.txt
+[1.585s] writing top-level names to camera_control.egg-info/top_level.txt
+[1.587s] reading manifest file 'camera_control.egg-info/SOURCES.txt'
+[1.589s] writing manifest file 'camera_control.egg-info/SOURCES.txt'
+[1.592s] running build_ext
+[1.592s] Creating /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera-control.egg-link (link to .)
+[1.593s] Installing ibvs_pid script to /home/seatech/projet_drone/install/camera_control/lib/camera_control
+[1.594s] Installing ibvs_smc script to /home/seatech/projet_drone/install/camera_control/lib/camera_control
+[1.597s] 
+[1.597s] Installed /home/seatech/projet_drone/build/camera_control
+[1.597s] running symlink_data
+[1.657s] Invoked command in '/home/seatech/projet_drone/build/camera_control' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/camera_control/build --no-deps symlink_data

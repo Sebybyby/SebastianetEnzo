@@ -1,0 +1,704 @@
+[0.000000] (-) TimerEvent: {}
+[0.004412] (camera_control) JobQueued: {'identifier': 'camera_control', 'dependencies': OrderedDict()}
+[0.004447] (drone_square) JobQueued: {'identifier': 'drone_square', 'dependencies': OrderedDict()}
+[0.004465] (image_subscriber) JobQueued: {'identifier': 'image_subscriber', 'dependencies': OrderedDict()}
+[0.004480] (sjtu_drone_bringup) JobQueued: {'identifier': 'sjtu_drone_bringup', 'dependencies': OrderedDict()}
+[0.004494] (sjtu_drone_description) JobQueued: {'identifier': 'sjtu_drone_description', 'dependencies': OrderedDict()}
+[0.004508] (camera_control) JobStarted: {'identifier': 'camera_control'}
+[0.022173] (drone_square) JobStarted: {'identifier': 'drone_square'}
+[0.026883] (image_subscriber) JobStarted: {'identifier': 'image_subscriber'}
+[0.030966] (sjtu_drone_bringup) JobStarted: {'identifier': 'sjtu_drone_bringup'}
+[0.101792] (-) TimerEvent: {}
+[0.203666] (-) TimerEvent: {}
+[0.304614] (-) TimerEvent: {}
+[0.444892] (-) TimerEvent: {}
+[0.654533] (-) TimerEvent: {}
+[0.757279] (-) TimerEvent: {}
+[0.859704] (-) TimerEvent: {}
+[1.080653] (-) TimerEvent: {}
+[1.188712] (-) TimerEvent: {}
+[1.290365] (-) TimerEvent: {}
+[1.319737] (drone_square) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/seatech/projet_drone/build/drone_square/build', '--no-deps', 'symlink_data'], 'cwd': '/home/seatech/projet_drone/build/drone_square', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US', 'USER': 'seatech', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/seatech', 'OLDPWD': '/home/seatech', 'DESKTOP_SESSION': 'xubuntu', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'ROS_PYTHON_VERSION': '3', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'QT_QPA_PLATFORMTHEME': 'gtk2', 'ROS_DISTRO': 'humble', 'LOGNAME': 'seatech', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CLUTTER_BACKEND': 'x11', 'TERM': 'xterm-256color', 'GTK_OVERLAY_SCROLLING': '0', 'XDG_SESSION_ID': 'c1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702', 'GDM_LANG': 'en_US', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0.0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'XDG_SESSION_DESKTOP': 'xubuntu', 'XAUTHORITY': '/home/seatech/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/seatech', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'xubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'XDG_VTNR': '7', 'PWD': '/home/seatech/projet_drone/build/drone_square', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.354644] (camera_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/seatech/projet_drone/build/camera_control/build', '--no-deps', 'symlink_data'], 'cwd': '/home/seatech/projet_drone/build/camera_control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US', 'USER': 'seatech', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/seatech', 'OLDPWD': '/home/seatech', 'DESKTOP_SESSION': 'xubuntu', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'ROS_PYTHON_VERSION': '3', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'QT_QPA_PLATFORMTHEME': 'gtk2', 'ROS_DISTRO': 'humble', 'LOGNAME': 'seatech', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CLUTTER_BACKEND': 'x11', 'TERM': 'xterm-256color', 'GTK_OVERLAY_SCROLLING': '0', 'XDG_SESSION_ID': 'c1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702', 'GDM_LANG': 'en_US', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0.0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'XDG_SESSION_DESKTOP': 'xubuntu', 'XAUTHORITY': '/home/seatech/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/seatech', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'xubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'XDG_VTNR': '7', 'PWD': '/home/seatech/projet_drone/build/camera_control', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.359768] (image_subscriber) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/seatech/projet_drone/build/image_subscriber/build', '--no-deps', 'symlink_data'], 'cwd': '/home/seatech/projet_drone/build/image_subscriber', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US', 'USER': 'seatech', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/seatech', 'OLDPWD': '/home/seatech', 'DESKTOP_SESSION': 'xubuntu', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'ROS_PYTHON_VERSION': '3', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'QT_QPA_PLATFORMTHEME': 'gtk2', 'ROS_DISTRO': 'humble', 'LOGNAME': 'seatech', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CLUTTER_BACKEND': 'x11', 'TERM': 'xterm-256color', 'GTK_OVERLAY_SCROLLING': '0', 'XDG_SESSION_ID': 'c1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702', 'GDM_LANG': 'en_US', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0.0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'XDG_SESSION_DESKTOP': 'xubuntu', 'XAUTHORITY': '/home/seatech/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/seatech', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'xubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'XDG_VTNR': '7', 'PWD': '/home/seatech/projet_drone/build/image_subscriber', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.379687] (sjtu_drone_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/seatech/projet_drone/build/sjtu_drone_bringup/build', '--no-deps', 'symlink_data'], 'cwd': '/home/seatech/projet_drone/build/sjtu_drone_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_US', 'USER': 'seatech', 'XDG_SEAT': 'seat0', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/seatech', 'OLDPWD': '/home/seatech', 'DESKTOP_SESSION': 'xubuntu', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'ROS_PYTHON_VERSION': '3', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873', 'QT_QPA_PLATFORMTHEME': 'gtk2', 'ROS_DISTRO': 'humble', 'LOGNAME': 'seatech', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'CLUTTER_BACKEND': 'x11', 'TERM': 'xterm-256color', 'GTK_OVERLAY_SCROLLING': '0', 'XDG_SESSION_ID': 'c1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702', 'GDM_LANG': 'en_US', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0', 'XDG_MENU_PREFIX': 'xfce-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0.0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'XDG_SESSION_DESKTOP': 'xubuntu', 'XAUTHORITY': '/home/seatech/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/seatech', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'xubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'XDG_VTNR': '7', 'PWD': '/home/seatech/projet_drone/build/sjtu_drone_bringup', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/seatech/projet_drone/build/sjtu_drone_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[1.392830] (-) TimerEvent: {}
+[1.509985] (-) TimerEvent: {}
+[1.575312] (image_subscriber) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[1.575500] (image_subscriber) StderrLine: {'line': b'  warnings.warn(\n'}
+[1.575565] (camera_control) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[1.575655] (camera_control) StderrLine: {'line': b'  warnings.warn(\n'}
+[1.590546] (drone_square) StdoutLine: {'line': b'running develop\n'}
+[1.597998] (camera_control) StdoutLine: {'line': b'running develop\n'}
+[1.598382] (image_subscriber) StdoutLine: {'line': b'running develop\n'}
+[1.614454] (-) TimerEvent: {}
+[1.629851] (sjtu_drone_bringup) StdoutLine: {'line': b'running develop\n'}
+[1.729492] (drone_square) StdoutLine: {'line': b'running egg_info\n'}
+[1.729616] (-) TimerEvent: {}
+[1.729765] (drone_square) StdoutLine: {'line': b'creating drone_square.egg-info\n'}
+[1.730234] (drone_square) StdoutLine: {'line': b'writing drone_square.egg-info/PKG-INFO\n'}
+[1.730680] (drone_square) StdoutLine: {'line': b'writing dependency_links to drone_square.egg-info/dependency_links.txt\n'}
+[1.730979] (image_subscriber) StdoutLine: {'line': b'running egg_info\n'}
+[1.731116] (drone_square) StdoutLine: {'line': b'writing entry points to drone_square.egg-info/entry_points.txt\n'}
+[1.731442] (image_subscriber) StdoutLine: {'line': b'creating image_subscriber.egg-info\n'}
+[1.731649] (image_subscriber) StdoutLine: {'line': b'writing image_subscriber.egg-info/PKG-INFO\n'}
+[1.731922] (image_subscriber) StdoutLine: {'line': b'writing dependency_links to image_subscriber.egg-info/dependency_links.txt\n'}
+[1.731994] (image_subscriber) StdoutLine: {'line': b'writing entry points to image_subscriber.egg-info/entry_points.txt\n'}
+[1.732046] (image_subscriber) StdoutLine: {'line': b'writing requirements to image_subscriber.egg-info/requires.txt\n'}
+[1.732228] (image_subscriber) StdoutLine: {'line': b'writing top-level names to image_subscriber.egg-info/top_level.txt\n'}
+[1.732485] (image_subscriber) StdoutLine: {'line': b"writing manifest file 'image_subscriber.egg-info/SOURCES.txt'\n"}
+[1.732580] (drone_square) StdoutLine: {'line': b'writing requirements to drone_square.egg-info/requires.txt\n'}
+[1.732917] (drone_square) StdoutLine: {'line': b'writing top-level names to drone_square.egg-info/top_level.txt\n'}
+[1.733370] (drone_square) StdoutLine: {'line': b"writing manifest file 'drone_square.egg-info/SOURCES.txt'\n"}
+[1.734861] (drone_square) StdoutLine: {'line': b"reading manifest file 'drone_square.egg-info/SOURCES.txt'\n"}
+[1.735254] (image_subscriber) StdoutLine: {'line': b"reading manifest file 'image_subscriber.egg-info/SOURCES.txt'\n"}
+[1.735843] (drone_square) StdoutLine: {'line': b"writing manifest file 'drone_square.egg-info/SOURCES.txt'\n"}
+[1.736562] (image_subscriber) StdoutLine: {'line': b"writing manifest file 'image_subscriber.egg-info/SOURCES.txt'\n"}
+[1.737330] (image_subscriber) StdoutLine: {'line': b'running build_ext\n'}
+[1.737411] (drone_square) StdoutLine: {'line': b'running build_ext\n'}
+[1.737843] (camera_control) StdoutLine: {'line': b'running egg_info\n'}
+[1.738008] (camera_control) StdoutLine: {'line': b'creating camera_control.egg-info\n'}
+[1.738064] (camera_control) StdoutLine: {'line': b'writing camera_control.egg-info/PKG-INFO\n'}
+[1.738116] (image_subscriber) StdoutLine: {'line': b'Creating /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image-subscriber.egg-link (link to .)\n'}
+[1.738253] (drone_square) StdoutLine: {'line': b'Creating /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone-square.egg-link (link to .)\n'}
+[1.738562] (camera_control) StdoutLine: {'line': b'writing dependency_links to camera_control.egg-info/dependency_links.txt\n'}
+[1.738698] (camera_control) StdoutLine: {'line': b'writing entry points to camera_control.egg-info/entry_points.txt\n'}
+[1.738892] (camera_control) StdoutLine: {'line': b'writing requirements to camera_control.egg-info/requires.txt\n'}
+[1.738944] (camera_control) StdoutLine: {'line': b'writing top-level names to camera_control.egg-info/top_level.txt\n'}
+[1.738993] (camera_control) StdoutLine: {'line': b"writing manifest file 'camera_control.egg-info/SOURCES.txt'\n"}
+[1.739364] (image_subscriber) StdoutLine: {'line': b'Installing image_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber\n'}
+[1.739751] (image_subscriber) StdoutLine: {'line': b'Installing pose_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber\n'}
+[1.739828] (image_subscriber) StdoutLine: {'line': b'\n'}
+[1.740008] (image_subscriber) StdoutLine: {'line': b'Installed /home/seatech/projet_drone/build/image_subscriber\n'}
+[1.740077] (image_subscriber) StdoutLine: {'line': b'running symlink_data\n'}
+[1.740255] (image_subscriber) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/image_subscriber/share/ament_index\n'}
+[1.740386] (image_subscriber) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/image_subscriber/share/ament_index/resource_index\n'}
+[1.740561] (image_subscriber) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/image_subscriber/share/ament_index/resource_index/packages\n'}
+[1.740691] (image_subscriber) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/image_subscriber/resource/image_subscriber -> /home/seatech/projet_drone/install/image_subscriber/share/ament_index/resource_index/packages\n'}
+[1.740747] (image_subscriber) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/image_subscriber/package.xml -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber\n'}
+[1.741001] (image_subscriber) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/launch\n'}
+[1.741071] (image_subscriber) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/image_subscriber/launch/image_launch.py -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/launch\n'}
+[1.741124] (image_subscriber) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/image_subscriber/launch/image_launch.xml -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/launch\n'}
+[1.741620] (drone_square) StdoutLine: {'line': b'Installing red_stop script to /home/seatech/projet_drone/install/drone_square/lib/drone_square\n'}
+[1.742032] (drone_square) StdoutLine: {'line': b'Installing square_flight script to /home/seatech/projet_drone/install/drone_square/lib/drone_square\n'}
+[1.742515] (drone_square) StdoutLine: {'line': b'\n'}
+[1.742588] (drone_square) StdoutLine: {'line': b'Installed /home/seatech/projet_drone/build/drone_square\n'}
+[1.742803] (camera_control) StdoutLine: {'line': b"reading manifest file 'camera_control.egg-info/SOURCES.txt'\n"}
+[1.742875] (drone_square) StdoutLine: {'line': b'running symlink_data\n'}
+[1.743310] (drone_square) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/drone_square/share/ament_index\n'}
+[1.743382] (drone_square) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index\n'}
+[1.743741] (camera_control) StdoutLine: {'line': b"writing manifest file 'camera_control.egg-info/SOURCES.txt'\n"}
+[1.743800] (drone_square) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index/packages\n'}
+[1.744154] (drone_square) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/drone_square/resource/drone_square -> /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index/packages\n'}
+[1.744570] (drone_square) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/drone_square/package.xml -> /home/seatech/projet_drone/install/drone_square/share/drone_square\n'}
+[1.745494] (camera_control) StdoutLine: {'line': b'running build_ext\n'}
+[1.745702] (camera_control) StdoutLine: {'line': b'Creating /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera-control.egg-link (link to .)\n'}
+[1.746443] (camera_control) StdoutLine: {'line': b'Installing ibvs_pid script to /home/seatech/projet_drone/install/camera_control/lib/camera_control\n'}
+[1.746730] (camera_control) StdoutLine: {'line': b'Installing ibvs_smc script to /home/seatech/projet_drone/install/camera_control/lib/camera_control\n'}
+[1.746810] (camera_control) StdoutLine: {'line': b'\n'}
+[1.746925] (camera_control) StdoutLine: {'line': b'Installed /home/seatech/projet_drone/build/camera_control\n'}
+[1.747056] (camera_control) StdoutLine: {'line': b'running symlink_data\n'}
+[1.747382] (camera_control) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/camera_control/share/ament_index\n'}
+[1.747453] (camera_control) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/camera_control/share/ament_index/resource_index\n'}
+[1.747533] (camera_control) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/camera_control/share/ament_index/resource_index/packages\n'}
+[1.747586] (camera_control) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/camera_control/resource/camera_control -> /home/seatech/projet_drone/install/camera_control/share/ament_index/resource_index/packages\n'}
+[1.747636] (camera_control) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/camera_control/package.xml -> /home/seatech/projet_drone/install/camera_control/share/camera_control\n'}
+[1.763995] (sjtu_drone_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[1.764158] (sjtu_drone_bringup) StdoutLine: {'line': b'creating sjtu_drone_bringup.egg-info\n'}
+[1.764222] (sjtu_drone_bringup) StdoutLine: {'line': b'writing sjtu_drone_bringup.egg-info/PKG-INFO\n'}
+[1.765197] (sjtu_drone_bringup) StdoutLine: {'line': b'writing dependency_links to sjtu_drone_bringup.egg-info/dependency_links.txt\n'}
+[1.765645] (sjtu_drone_bringup) StdoutLine: {'line': b'writing entry points to sjtu_drone_bringup.egg-info/entry_points.txt\n'}
+[1.767962] (sjtu_drone_bringup) StdoutLine: {'line': b'writing requirements to sjtu_drone_bringup.egg-info/requires.txt\n'}
+[1.768280] (sjtu_drone_bringup) StdoutLine: {'line': b'writing top-level names to sjtu_drone_bringup.egg-info/top_level.txt\n'}
+[1.769592] (sjtu_drone_bringup) StdoutLine: {'line': b"writing manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'\n"}
+[1.777046] (sjtu_drone_bringup) StdoutLine: {'line': b"reading manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'\n"}
+[1.778691] (sjtu_drone_bringup) StdoutLine: {'line': b"writing manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'\n"}
+[1.780928] (image_subscriber) CommandEnded: {'returncode': 0}
+[1.781786] (sjtu_drone_bringup) StdoutLine: {'line': b'running build_ext\n'}
+[1.782175] (sjtu_drone_bringup) StdoutLine: {'line': b'Creating /home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages/sjtu-drone-bringup.egg-link (link to .)\n'}
+[1.784795] (sjtu_drone_bringup) StdoutLine: {'line': b'Installing spawn_drone script to /home/seatech/projet_drone/install/sjtu_drone_bringup/lib/sjtu_drone_bringup\n'}
+[1.784905] (sjtu_drone_bringup) StdoutLine: {'line': b'\n'}
+[1.784973] (sjtu_drone_bringup) StdoutLine: {'line': b'Installed /home/seatech/projet_drone/build/sjtu_drone_bringup\n'}
+[1.785709] (sjtu_drone_bringup) StdoutLine: {'line': b'running symlink_data\n'}
+[1.790465] (sjtu_drone_bringup) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index\n'}
+[1.790613] (sjtu_drone_bringup) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index\n'}
+[1.791550] (sjtu_drone_bringup) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index/packages\n'}
+[1.791631] (sjtu_drone_bringup) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/resource/sjtu_drone_bringup -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index/packages\n'}
+[1.791687] (sjtu_drone_bringup) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/package.xml -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup\n'}
+[1.791739] (sjtu_drone_bringup) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch\n'}
+[1.792212] (sjtu_drone_bringup) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/launch/sjtu_drone_gazebo.launch.py -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch\n'}
+[1.792289] (sjtu_drone_bringup) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/launch/sjtu_drone_bringup.launch.py -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch\n'}
+[1.792343] (sjtu_drone_bringup) StdoutLine: {'line': b'creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/rviz\n'}
+[1.792392] (sjtu_drone_bringup) StdoutLine: {'line': b'symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/rviz/rviz.rviz -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/rviz\n'}
+[1.811800] (image_subscriber) JobEnded: {'identifier': 'image_subscriber', 'rc': 0}
+[1.812208] (sjtu_drone_description) JobStarted: {'identifier': 'sjtu_drone_description'}
+[1.817275] (camera_control) CommandEnded: {'returncode': 0}
+[1.831347] (-) TimerEvent: {}
+[1.832313] (camera_control) JobEnded: {'identifier': 'camera_control', 'rc': 0}
+[1.834479] (drone_square) CommandEnded: {'returncode': 0}
+[1.843413] (drone_square) JobEnded: {'identifier': 'drone_square', 'rc': 0}
+[1.846522] (sjtu_drone_description) JobProgress: {'identifier': 'sjtu_drone_description', 'progress': 'cmake'}
+[1.846555] (sjtu_drone_description) Command: {'cmd': ['/usr/bin/cmake', '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/seatech/projet_drone/install/sjtu_drone_description'], 'cwd': '/home/seatech/projet_drone/build/sjtu_drone_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US'), ('USER', 'seatech'), ('XDG_SEAT', 'seat0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/seatech'), ('OLDPWD', '/home/seatech'), ('DESKTOP_SESSION', 'xubuntu'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('ROS_PYTHON_VERSION', '3'), ('XDG_SEAT_PATH', '/org/freedesktop/DisplayManager/Seat0'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('QT_QPA_PLATFORMTHEME', 'gtk2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'seatech'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CLUTTER_BACKEND', 'x11'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702'), ('GDM_LANG', 'en_US'), ('XDG_SESSION_PATH', '/org/freedesktop/DisplayManager/Session0'), ('XDG_MENU_PREFIX', 'xfce-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('XDG_SESSION_DESKTOP', 'xubuntu'), ('XAUTHORITY', '/home/seatech/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XDG_GREETER_DATA_DIR', '/var/lib/lightdm-data/seatech'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'xubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('XDG_VTNR', '7'), ('PWD', '/home/seatech/projet_drone/build/sjtu_drone_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.848654] (sjtu_drone_bringup) CommandEnded: {'returncode': 0}
+[1.859694] (sjtu_drone_bringup) JobEnded: {'identifier': 'sjtu_drone_bringup', 'rc': 0}
+[1.931462] (-) TimerEvent: {}
+[2.033061] (-) TimerEvent: {}
+[2.039920] (sjtu_drone_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.136794] (-) TimerEvent: {}
+[2.238477] (sjtu_drone_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.238812] (-) TimerEvent: {}
+[2.265157] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.341921] (-) TimerEvent: {}
+[2.366723] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.372965] (sjtu_drone_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.373968] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.375804] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.381600] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.444577] (-) TimerEvent: {}
+[2.481513] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.488982] (sjtu_drone_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.489787] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.490244] (sjtu_drone_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.500913] (sjtu_drone_description) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[2.501700] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[2.520622] (sjtu_drone_description) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[2.544921] (-) TimerEvent: {}
+[2.570449] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'OGRE-Terrain'\n"}
+[2.591908] (sjtu_drone_description) StdoutLine: {'line': b'--   Found OGRE-Terrain, version 1.9.0\n'}
+[2.645297] (-) TimerEvent: {}
+[2.650089] (sjtu_drone_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.757433] (-) TimerEvent: {}
+[2.805401] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.858286] (-) TimerEvent: {}
+[2.895210] (sjtu_drone_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.958530] (-) TimerEvent: {}
+[2.972069] (sjtu_drone_description) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.999003] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.059844] (-) TimerEvent: {}
+[3.087886] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.098895] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.117657] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.149222] (sjtu_drone_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.160281] (-) TimerEvent: {}
+[3.185299] (sjtu_drone_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.261613] (-) TimerEvent: {}
+[3.271429] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.277232] (sjtu_drone_description) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.361768] (-) TimerEvent: {}
+[3.421957] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.449099] (sjtu_drone_description) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.463248] (-) TimerEvent: {}
+[3.494018] (sjtu_drone_description) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.514349] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.563398] (-) TimerEvent: {}
+[3.654979] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.655121] (sjtu_drone_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.664131] (-) TimerEvent: {}
+[3.734259] (sjtu_drone_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.735108] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.764305] (-) TimerEvent: {}
+[3.846925] (sjtu_drone_description) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[3.865462] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[3.865595] (-) TimerEvent: {}
+[3.883094] (sjtu_drone_description) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[3.965992] (-) TimerEvent: {}
+[4.023355] (sjtu_drone_description) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[4.069486] (-) TimerEvent: {}
+[4.090289] (sjtu_drone_description) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[4.150563] (sjtu_drone_description) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[4.169675] (-) TimerEvent: {}
+[4.197740] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[4.253810] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[4.261519] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[4.272547] (-) TimerEvent: {}
+[4.281259] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[4.285962] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[4.286621] (sjtu_drone_description) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[4.292338] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[4.308639] (sjtu_drone_description) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[4.352888] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[4.367371] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[4.373200] (-) TimerEvent: {}
+[4.374201] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[4.374299] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[4.378250] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[4.378352] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[4.384119] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[4.384247] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[4.390708] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[4.390846] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[4.398011] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[4.398137] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[4.403450] (sjtu_drone_description) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[4.473561] (-) TimerEvent: {}
+[4.493960] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[4.497728] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[4.498419] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[4.519227] (sjtu_drone_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[4.528634] (sjtu_drone_description) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[4.535181] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[4.561457] (sjtu_drone_description) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[4.573671] (-) TimerEvent: {}
+[4.610411] (sjtu_drone_description) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[4.619535] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[4.638198] (sjtu_drone_description) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[4.674633] (-) TimerEvent: {}
+[4.682577] (sjtu_drone_description) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[4.687332] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[4.687792] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[4.705530] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[4.711364] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[4.729468] (sjtu_drone_description) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[4.774807] (-) TimerEvent: {}
+[4.786618] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[4.791728] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[4.792304] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[4.793702] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[4.794328] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[4.795485] (sjtu_drone_description) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[4.809056] (sjtu_drone_description) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[4.810854] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[4.814469] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[4.815180] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[4.815538] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[4.821160] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[4.821261] (sjtu_drone_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[4.874896] (-) TimerEvent: {}
+[4.928826] (sjtu_drone_description) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[4.941511] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[4.958582] (sjtu_drone_description) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[4.975194] (-) TimerEvent: {}
+[5.005797] (sjtu_drone_description) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[5.014293] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[5.030815] (sjtu_drone_description) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[5.072408] (sjtu_drone_description) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[5.072984] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[5.073449] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[5.073932] (sjtu_drone_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[5.075358] (-) TimerEvent: {}
+[5.081589] (sjtu_drone_description) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[5.082030] (sjtu_drone_description) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[5.098931] (sjtu_drone_description) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[5.149890] (sjtu_drone_description) StdoutLine: {'line': b'-- Found gazebo_plugins: 3.9.0 (/opt/ros/humble/share/gazebo_plugins/cmake)\n'}
+[5.175846] (-) TimerEvent: {}
+[5.262640] (sjtu_drone_description) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[5.283089] (-) TimerEvent: {}
+[5.306798] (sjtu_drone_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.383458] (-) TimerEvent: {}
+[5.407836] (sjtu_drone_description) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.409034] (sjtu_drone_description) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/include;$<BUILD_INTERFACE:/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/include>\n'}
+[5.409167] (sjtu_drone_description) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.412312] (sjtu_drone_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.415145] (sjtu_drone_description) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.415237] (sjtu_drone_description) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.416236] (sjtu_drone_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.425509] (sjtu_drone_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.483544] (-) TimerEvent: {}
+[5.584211] (-) TimerEvent: {}
+[5.663232] (sjtu_drone_description) StdoutLine: {'line': b'-- Generating done\n'}
+[5.669088] (sjtu_drone_description) StdoutLine: {'line': b'-- Build files have been written to: /home/seatech/projet_drone/build/sjtu_drone_description\n'}
+[5.682126] (sjtu_drone_description) CommandEnded: {'returncode': 0}
+[5.682648] (sjtu_drone_description) JobProgress: {'identifier': 'sjtu_drone_description', 'progress': 'build'}
+[5.682677] (sjtu_drone_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/seatech/projet_drone/build/sjtu_drone_description', '--', '-j4', '-l4'], 'cwd': '/home/seatech/projet_drone/build/sjtu_drone_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US'), ('USER', 'seatech'), ('XDG_SEAT', 'seat0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/seatech'), ('OLDPWD', '/home/seatech'), ('DESKTOP_SESSION', 'xubuntu'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('ROS_PYTHON_VERSION', '3'), ('XDG_SEAT_PATH', '/org/freedesktop/DisplayManager/Seat0'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('QT_QPA_PLATFORMTHEME', 'gtk2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'seatech'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CLUTTER_BACKEND', 'x11'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702'), ('GDM_LANG', 'en_US'), ('XDG_SESSION_PATH', '/org/freedesktop/DisplayManager/Session0'), ('XDG_MENU_PREFIX', 'xfce-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('XDG_SESSION_DESKTOP', 'xubuntu'), ('XAUTHORITY', '/home/seatech/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XDG_GREETER_DATA_DIR', '/var/lib/lightdm-data/seatech'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'xubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('XDG_VTNR', '7'), ('PWD', '/home/seatech/projet_drone/build/sjtu_drone_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.684812] (-) TimerEvent: {}
+[5.749388] (sjtu_drone_description) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/plugin_drone.dir/src/plugin_drone.cpp.o\x1b[0m\n'}
+[5.751867] (sjtu_drone_description) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/plugin_drone.dir/src/pid_controller.cpp.o\x1b[0m\n'}
+[5.788095] (-) TimerEvent: {}
+[5.890119] (-) TimerEvent: {}
+[5.993465] (-) TimerEvent: {}
+[6.094536] (-) TimerEvent: {}
+[6.195509] (-) TimerEvent: {}
+[6.296164] (-) TimerEvent: {}
+[6.396706] (-) TimerEvent: {}
+[6.497241] (-) TimerEvent: {}
+[6.598070] (-) TimerEvent: {}
+[6.698387] (-) TimerEvent: {}
+[6.798752] (-) TimerEvent: {}
+[6.899160] (-) TimerEvent: {}
+[7.007494] (-) TimerEvent: {}
+[7.107855] (-) TimerEvent: {}
+[7.211332] (-) TimerEvent: {}
+[7.312114] (-) TimerEvent: {}
+[7.413296] (-) TimerEvent: {}
+[7.514162] (-) TimerEvent: {}
+[7.782649] (-) TimerEvent: {}
+[7.941869] (-) TimerEvent: {}
+[8.042950] (-) TimerEvent: {}
+[8.180977] (-) TimerEvent: {}
+[8.287217] (-) TimerEvent: {}
+[8.388041] (-) TimerEvent: {}
+[8.538352] (-) TimerEvent: {}
+[8.644697] (-) TimerEvent: {}
+[8.747484] (-) TimerEvent: {}
+[8.849417] (-) TimerEvent: {}
+[8.950586] (-) TimerEvent: {}
+[9.054926] (-) TimerEvent: {}
+[9.155688] (-) TimerEvent: {}
+[9.258649] (-) TimerEvent: {}
+[9.359436] (-) TimerEvent: {}
+[9.462426] (-) TimerEvent: {}
+[9.563557] (-) TimerEvent: {}
+[9.664297] (-) TimerEvent: {}
+[9.765317] (-) TimerEvent: {}
+[9.876207] (-) TimerEvent: {}
+[9.976781] (-) TimerEvent: {}
+[10.077450] (-) TimerEvent: {}
+[10.179634] (-) TimerEvent: {}
+[10.282198] (-) TimerEvent: {}
+[10.383276] (-) TimerEvent: {}
+[10.483688] (-) TimerEvent: {}
+[10.586656] (-) TimerEvent: {}
+[10.688209] (-) TimerEvent: {}
+[10.789289] (-) TimerEvent: {}
+[10.890100] (-) TimerEvent: {}
+[10.992534] (-) TimerEvent: {}
+[11.094513] (-) TimerEvent: {}
+[11.197582] (-) TimerEvent: {}
+[11.298772] (-) TimerEvent: {}
+[11.400024] (-) TimerEvent: {}
+[11.500913] (-) TimerEvent: {}
+[11.601705] (-) TimerEvent: {}
+[11.702343] (-) TimerEvent: {}
+[11.805010] (-) TimerEvent: {}
+[11.906065] (-) TimerEvent: {}
+[12.006717] (-) TimerEvent: {}
+[12.108392] (-) TimerEvent: {}
+[12.209337] (-) TimerEvent: {}
+[12.310093] (-) TimerEvent: {}
+[12.410779] (-) TimerEvent: {}
+[12.511177] (-) TimerEvent: {}
+[12.612819] (-) TimerEvent: {}
+[12.713609] (-) TimerEvent: {}
+[12.814076] (-) TimerEvent: {}
+[12.918169] (-) TimerEvent: {}
+[13.018559] (-) TimerEvent: {}
+[13.119912] (-) TimerEvent: {}
+[13.221433] (-) TimerEvent: {}
+[13.324307] (-) TimerEvent: {}
+[13.426955] (-) TimerEvent: {}
+[13.529640] (-) TimerEvent: {}
+[13.638002] (-) TimerEvent: {}
+[13.741319] (-) TimerEvent: {}
+[13.842408] (-) TimerEvent: {}
+[13.943511] (-) TimerEvent: {}
+[14.047096] (-) TimerEvent: {}
+[14.148768] (-) TimerEvent: {}
+[14.249340] (-) TimerEvent: {}
+[14.351281] (-) TimerEvent: {}
+[14.452635] (-) TimerEvent: {}
+[14.554783] (-) TimerEvent: {}
+[14.655961] (-) TimerEvent: {}
+[14.762613] (-) TimerEvent: {}
+[14.863048] (-) TimerEvent: {}
+[14.965059] (-) TimerEvent: {}
+[15.065463] (-) TimerEvent: {}
+[15.166577] (-) TimerEvent: {}
+[15.267364] (-) TimerEvent: {}
+[15.367904] (-) TimerEvent: {}
+[15.470023] (-) TimerEvent: {}
+[15.571091] (-) TimerEvent: {}
+[15.674140] (-) TimerEvent: {}
+[15.774695] (-) TimerEvent: {}
+[15.875475] (-) TimerEvent: {}
+[15.976971] (-) TimerEvent: {}
+[16.079955] (-) TimerEvent: {}
+[16.180998] (-) TimerEvent: {}
+[16.281952] (-) TimerEvent: {}
+[16.385990] (-) TimerEvent: {}
+[16.487083] (-) TimerEvent: {}
+[16.588050] (-) TimerEvent: {}
+[16.689125] (-) TimerEvent: {}
+[16.792128] (-) TimerEvent: {}
+[16.892585] (-) TimerEvent: {}
+[16.993710] (-) TimerEvent: {}
+[17.095828] (-) TimerEvent: {}
+[17.196710] (-) TimerEvent: {}
+[17.297339] (-) TimerEvent: {}
+[17.397919] (-) TimerEvent: {}
+[17.498317] (-) TimerEvent: {}
+[17.598731] (-) TimerEvent: {}
+[17.701897] (-) TimerEvent: {}
+[17.802834] (-) TimerEvent: {}
+[17.903556] (-) TimerEvent: {}
+[18.004725] (-) TimerEvent: {}
+[18.106872] (-) TimerEvent: {}
+[18.207224] (-) TimerEvent: {}
+[18.312872] (-) TimerEvent: {}
+[18.415640] (-) TimerEvent: {}
+[18.517711] (-) TimerEvent: {}
+[18.618140] (-) TimerEvent: {}
+[18.718616] (-) TimerEvent: {}
+[18.819956] (-) TimerEvent: {}
+[18.926006] (-) TimerEvent: {}
+[19.026770] (-) TimerEvent: {}
+[19.127668] (-) TimerEvent: {}
+[19.231479] (-) TimerEvent: {}
+[19.332546] (-) TimerEvent: {}
+[19.433555] (-) TimerEvent: {}
+[19.535586] (-) TimerEvent: {}
+[19.636614] (-) TimerEvent: {}
+[19.737338] (-) TimerEvent: {}
+[19.838315] (-) TimerEvent: {}
+[19.940326] (-) TimerEvent: {}
+[20.041504] (-) TimerEvent: {}
+[20.142643] (-) TimerEvent: {}
+[20.243191] (-) TimerEvent: {}
+[20.343665] (-) TimerEvent: {}
+[20.445468] (-) TimerEvent: {}
+[20.548883] (-) TimerEvent: {}
+[20.649603] (-) TimerEvent: {}
+[20.751583] (-) TimerEvent: {}
+[20.856866] (-) TimerEvent: {}
+[20.957334] (-) TimerEvent: {}
+[21.078752] (-) TimerEvent: {}
+[21.179635] (-) TimerEvent: {}
+[21.280243] (-) TimerEvent: {}
+[21.388011] (-) TimerEvent: {}
+[21.493338] (-) TimerEvent: {}
+[21.601295] (-) TimerEvent: {}
+[21.702117] (-) TimerEvent: {}
+[21.802519] (-) TimerEvent: {}
+[21.905376] (-) TimerEvent: {}
+[22.007683] (-) TimerEvent: {}
+[22.113274] (-) TimerEvent: {}
+[22.214765] (-) TimerEvent: {}
+[22.330550] (-) TimerEvent: {}
+[22.486229] (-) TimerEvent: {}
+[22.588818] (-) TimerEvent: {}
+[22.689475] (-) TimerEvent: {}
+[22.791336] (-) TimerEvent: {}
+[22.892049] (-) TimerEvent: {}
+[23.011789] (-) TimerEvent: {}
+[23.114158] (-) TimerEvent: {}
+[23.214735] (-) TimerEvent: {}
+[23.315212] (-) TimerEvent: {}
+[23.432517] (-) TimerEvent: {}
+[23.532933] (-) TimerEvent: {}
+[23.634013] (-) TimerEvent: {}
+[23.734702] (-) TimerEvent: {}
+[23.835271] (-) TimerEvent: {}
+[23.935515] (-) TimerEvent: {}
+[24.039550] (-) TimerEvent: {}
+[24.147262] (-) TimerEvent: {}
+[24.254325] (-) TimerEvent: {}
+[24.355473] (-) TimerEvent: {}
+[24.461600] (-) TimerEvent: {}
+[24.562794] (-) TimerEvent: {}
+[24.663503] (-) TimerEvent: {}
+[24.775228] (-) TimerEvent: {}
+[24.875707] (-) TimerEvent: {}
+[24.981433] (-) TimerEvent: {}
+[25.082497] (-) TimerEvent: {}
+[25.185488] (-) TimerEvent: {}
+[25.289790] (-) TimerEvent: {}
+[25.392058] (-) TimerEvent: {}
+[25.499586] (-) TimerEvent: {}
+[25.600001] (-) TimerEvent: {}
+[25.704236] (-) TimerEvent: {}
+[25.804825] (-) TimerEvent: {}
+[25.905406] (-) TimerEvent: {}
+[26.006243] (-) TimerEvent: {}
+[26.108275] (-) TimerEvent: {}
+[26.211516] (-) TimerEvent: {}
+[26.322816] (-) TimerEvent: {}
+[26.423382] (-) TimerEvent: {}
+[26.543638] (-) TimerEvent: {}
+[26.645003] (-) TimerEvent: {}
+[26.746225] (-) TimerEvent: {}
+[26.849442] (-) TimerEvent: {}
+[26.959899] (-) TimerEvent: {}
+[27.065315] (-) TimerEvent: {}
+[27.171119] (-) TimerEvent: {}
+[27.271645] (-) TimerEvent: {}
+[27.374287] (-) TimerEvent: {}
+[27.474729] (-) TimerEvent: {}
+[27.575049] (-) TimerEvent: {}
+[27.677926] (-) TimerEvent: {}
+[27.779035] (-) TimerEvent: {}
+[27.880140] (-) TimerEvent: {}
+[27.983808] (-) TimerEvent: {}
+[28.086120] (-) TimerEvent: {}
+[28.195333] (-) TimerEvent: {}
+[28.296941] (-) TimerEvent: {}
+[28.405819] (-) TimerEvent: {}
+[28.509071] (-) TimerEvent: {}
+[28.613193] (-) TimerEvent: {}
+[28.715102] (-) TimerEvent: {}
+[28.818058] (-) TimerEvent: {}
+[28.918461] (-) TimerEvent: {}
+[29.055112] (-) TimerEvent: {}
+[29.163149] (-) TimerEvent: {}
+[29.263569] (-) TimerEvent: {}
+[29.364103] (-) TimerEvent: {}
+[29.464921] (-) TimerEvent: {}
+[29.566860] (-) TimerEvent: {}
+[29.678441] (-) TimerEvent: {}
+[29.779475] (-) TimerEvent: {}
+[29.879797] (-) TimerEvent: {}
+[29.980065] (-) TimerEvent: {}
+[30.081009] (-) TimerEvent: {}
+[30.181360] (-) TimerEvent: {}
+[30.281770] (-) TimerEvent: {}
+[30.382273] (-) TimerEvent: {}
+[30.488095] (-) TimerEvent: {}
+[30.589301] (-) TimerEvent: {}
+[30.707804] (-) TimerEvent: {}
+[30.809936] (-) TimerEvent: {}
+[30.910629] (-) TimerEvent: {}
+[31.042571] (-) TimerEvent: {}
+[31.143877] (-) TimerEvent: {}
+[31.257516] (-) TimerEvent: {}
+[31.359465] (-) TimerEvent: {}
+[31.461315] (-) TimerEvent: {}
+[31.562632] (-) TimerEvent: {}
+[31.663083] (-) TimerEvent: {}
+[31.763351] (-) TimerEvent: {}
+[31.877115] (-) TimerEvent: {}
+[31.978657] (-) TimerEvent: {}
+[32.082299] (-) TimerEvent: {}
+[32.184671] (-) TimerEvent: {}
+[32.286160] (-) TimerEvent: {}
+[32.387001] (-) TimerEvent: {}
+[32.499200] (-) TimerEvent: {}
+[32.603162] (-) TimerEvent: {}
+[32.716654] (-) TimerEvent: {}
+[32.819533] (-) TimerEvent: {}
+[32.921627] (-) TimerEvent: {}
+[33.024603] (-) TimerEvent: {}
+[33.125349] (-) TimerEvent: {}
+[33.270655] (-) TimerEvent: {}
+[33.377291] (-) TimerEvent: {}
+[33.477844] (-) TimerEvent: {}
+[33.579699] (-) TimerEvent: {}
+[33.686781] (-) TimerEvent: {}
+[33.788377] (-) TimerEvent: {}
+[33.888918] (-) TimerEvent: {}
+[33.989293] (-) TimerEvent: {}
+[34.090094] (-) TimerEvent: {}
+[34.191494] (-) TimerEvent: {}
+[34.292748] (-) TimerEvent: {}
+[34.393879] (-) TimerEvent: {}
+[34.494169] (-) TimerEvent: {}
+[34.595130] (-) TimerEvent: {}
+[34.698779] (-) TimerEvent: {}
+[34.799073] (-) TimerEvent: {}
+[34.899616] (-) TimerEvent: {}
+[35.000309] (-) TimerEvent: {}
+[35.106998] (-) TimerEvent: {}
+[35.207391] (-) TimerEvent: {}
+[35.331478] (-) TimerEvent: {}
+[35.433292] (-) TimerEvent: {}
+[35.537293] (-) TimerEvent: {}
+[35.641319] (-) TimerEvent: {}
+[35.742997] (-) TimerEvent: {}
+[35.848077] (-) TimerEvent: {}
+[35.957307] (-) TimerEvent: {}
+[36.062485] (-) TimerEvent: {}
+[36.163741] (-) TimerEvent: {}
+[36.265339] (-) TimerEvent: {}
+[36.369595] (-) TimerEvent: {}
+[36.491771] (-) TimerEvent: {}
+[36.596230] (-) TimerEvent: {}
+[36.696966] (-) TimerEvent: {}
+[36.802324] (-) TimerEvent: {}
+[36.913962] (-) TimerEvent: {}
+[37.016051] (-) TimerEvent: {}
+[37.122346] (-) TimerEvent: {}
+[37.229459] (-) TimerEvent: {}
+[37.331055] (-) TimerEvent: {}
+[37.432334] (-) TimerEvent: {}
+[37.534969] (-) TimerEvent: {}
+[37.641282] (-) TimerEvent: {}
+[37.745246] (-) TimerEvent: {}
+[37.857316] (-) TimerEvent: {}
+[37.975291] (-) TimerEvent: {}
+[38.077470] (-) TimerEvent: {}
+[38.179773] (-) TimerEvent: {}
+[38.281409] (-) TimerEvent: {}
+[38.384660] (-) TimerEvent: {}
+[38.486622] (-) TimerEvent: {}
+[38.588762] (-) TimerEvent: {}
+[38.697060] (-) TimerEvent: {}
+[38.797597] (-) TimerEvent: {}
+[38.899007] (-) TimerEvent: {}
+[39.014010] (-) TimerEvent: {}
+[39.123915] (-) TimerEvent: {}
+[39.224452] (-) TimerEvent: {}
+[39.325507] (-) TimerEvent: {}
+[39.433740] (-) TimerEvent: {}
+[39.548519] (-) TimerEvent: {}
+[39.665290] (-) TimerEvent: {}
+[39.795601] (-) TimerEvent: {}
+[39.905254] (-) TimerEvent: {}
+[39.986244] (sjtu_drone_description) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/plugins/libplugin_drone.so\x1b[0m\n'}
+[40.005492] (-) TimerEvent: {}
+[40.111873] (-) TimerEvent: {}
+[40.212193] (-) TimerEvent: {}
+[40.313019] (-) TimerEvent: {}
+[40.415124] (-) TimerEvent: {}
+[40.516518] (-) TimerEvent: {}
+[40.617805] (-) TimerEvent: {}
+[40.718862] (-) TimerEvent: {}
+[40.819402] (-) TimerEvent: {}
+[40.920866] (-) TimerEvent: {}
+[41.022529] (-) TimerEvent: {}
+[41.130344] (-) TimerEvent: {}
+[41.232678] (-) TimerEvent: {}
+[41.334090] (-) TimerEvent: {}
+[41.434706] (-) TimerEvent: {}
+[41.537753] (-) TimerEvent: {}
+[41.641004] (-) TimerEvent: {}
+[41.744195] (-) TimerEvent: {}
+[41.844940] (-) TimerEvent: {}
+[41.945639] (-) TimerEvent: {}
+[41.997914] (sjtu_drone_description) StdoutLine: {'line': b'[100%] Built target plugin_drone\n'}
+[42.011471] (sjtu_drone_description) CommandEnded: {'returncode': 0}
+[42.011759] (sjtu_drone_description) JobProgress: {'identifier': 'sjtu_drone_description', 'progress': 'install'}
+[42.021585] (sjtu_drone_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/seatech/projet_drone/build/sjtu_drone_description'], 'cwd': '/home/seatech/projet_drone/build/sjtu_drone_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_US'), ('USER', 'seatech'), ('XDG_SEAT', 'seat0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/seatech'), ('OLDPWD', '/home/seatech'), ('DESKTOP_SESSION', 'xubuntu'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('ROS_PYTHON_VERSION', '3'), ('XDG_SEAT_PATH', '/org/freedesktop/DisplayManager/Seat0'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('QT_QPA_PLATFORMTHEME', 'gtk2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'seatech'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('CLUTTER_BACKEND', 'x11'), ('TERM', 'xterm-256color'), ('GTK_OVERLAY_SCROLLING', '0'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/seatech/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/opt/xtensa-esp-elf/bin/:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/Seatech-VirtualBox:@/tmp/.ICE-unix/1702,unix/Seatech-VirtualBox:/tmp/.ICE-unix/1702'), ('GDM_LANG', 'en_US'), ('XDG_SESSION_PATH', '/org/freedesktop/DisplayManager/Session0'), ('XDG_MENU_PREFIX', 'xfce-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('XDG_SESSION_DESKTOP', 'xubuntu'), ('XAUTHORITY', '/home/seatech/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XDG_GREETER_DATA_DIR', '/var/lib/lightdm-data/seatech'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:83e33043-9d3e-4d5c-8fc7-48d4ebf8cb97'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'xubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('XDG_VTNR', '7'), ('PWD', '/home/seatech/projet_drone/build/sjtu_drone_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-xubuntu:/etc/xdg:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/xubuntu:/usr/share/xfce4:/home/seatech/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[42.028986] (sjtu_drone_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[42.029606] (sjtu_drone_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[42.029989] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/include/pid_controller.h\n'}
+[42.038896] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/include/plugin_drone.h\n'}
+[42.046564] (-) TimerEvent: {}
+[42.047340] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/library_path.sh\n'}
+[42.056096] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/library_path.dsv\n'}
+[42.065904] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/database.config\n'}
+[42.074677] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/model.config\n'}
+[42.088391] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/quadrotor_4.dae\n'}
+[42.098987] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/quadrotor_4.stl\n'}
+[42.108150] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/sjtu_drone.sdf\n'}
+[42.121192] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/urdf/sjtu_drone.urdf\n'}
+[42.135369] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/urdf/sjtu_drone.urdf.xacro\n'}
+[42.146824] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/playground.world\n'}
+[42.146969] (-) TimerEvent: {}
+[42.155434] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario1_3.world\n'}
+[42.165319] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario2.world\n'}
+[42.173907] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario3_2.world\n'}
+[42.183278] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/small_city.world\n'}
+[42.192384] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/package_run_dependencies/sjtu_drone_description\n'}
+[42.203392] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/parent_prefix_path/sjtu_drone_description\n'}
+[42.212840] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/ament_prefix_path.sh\n'}
+[42.221967] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/ament_prefix_path.dsv\n'}
+[42.231213] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/path.sh\n'}
+[42.240791] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/path.dsv\n'}
+[42.248682] (-) TimerEvent: {}
+[42.250292] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.bash\n'}
+[42.260933] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.sh\n'}
+[42.271338] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.zsh\n'}
+[42.284466] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.dsv\n'}
+[42.295358] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.dsv\n'}
+[42.305567] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/packages/sjtu_drone_description\n'}
+[42.315650] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[42.324127] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[42.333742] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[42.343121] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/sjtu_drone_descriptionConfig.cmake\n'}
+[42.349008] (-) TimerEvent: {}
+[42.351214] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/sjtu_drone_descriptionConfig-version.cmake\n'}
+[42.361715] (sjtu_drone_description) StdoutLine: {'line': b'-- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.xml\n'}
+[42.369375] (sjtu_drone_description) StdoutLine: {'line': b'-- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/lib/libplugin_drone.so\n'}
+[42.383530] (sjtu_drone_description) StdoutLine: {'line': b'-- Set runtime path of "/home/seatech/projet_drone/install/sjtu_drone_description/lib/libplugin_drone.so" to ""\n'}
+[42.383675] (sjtu_drone_description) StdoutLine: {'line': b'-- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/export_sjtu_drone_descriptionExport.cmake\n'}
+[42.384500] (sjtu_drone_description) StdoutLine: {'line': b'-- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/export_sjtu_drone_descriptionExport-noconfig.cmake\n'}
+[42.387442] (sjtu_drone_description) CommandEnded: {'returncode': 0}
+[42.405991] (sjtu_drone_description) JobEnded: {'identifier': 'sjtu_drone_description', 'rc': 0}
+[42.406846] (-) EventReactorShutdown: {}

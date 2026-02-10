@@ -1,0 +1,29 @@
+[1.349s] Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_bringup': PYTHONPATH=/home/seatech/projet_drone/build/sjtu_drone_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/sjtu_drone_bringup/build --no-deps symlink_data
+[1.599s] running develop
+[1.733s] running egg_info
+[1.733s] creating sjtu_drone_bringup.egg-info
+[1.733s] writing sjtu_drone_bringup.egg-info/PKG-INFO
+[1.734s] writing dependency_links to sjtu_drone_bringup.egg-info/dependency_links.txt
+[1.735s] writing entry points to sjtu_drone_bringup.egg-info/entry_points.txt
+[1.737s] writing requirements to sjtu_drone_bringup.egg-info/requires.txt
+[1.737s] writing top-level names to sjtu_drone_bringup.egg-info/top_level.txt
+[1.739s] writing manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'
+[1.746s] reading manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'
+[1.748s] writing manifest file 'sjtu_drone_bringup.egg-info/SOURCES.txt'
+[1.751s] running build_ext
+[1.751s] Creating /home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages/sjtu-drone-bringup.egg-link (link to .)
+[1.754s] Installing spawn_drone script to /home/seatech/projet_drone/install/sjtu_drone_bringup/lib/sjtu_drone_bringup
+[1.754s] 
+[1.754s] Installed /home/seatech/projet_drone/build/sjtu_drone_bringup
+[1.755s] running symlink_data
+[1.760s] creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index
+[1.760s] creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index
+[1.761s] creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index/packages
+[1.761s] symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/resource/sjtu_drone_bringup -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/ament_index/resource_index/packages
+[1.761s] symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/package.xml -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup
+[1.761s] creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch
+[1.761s] symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/launch/sjtu_drone_gazebo.launch.py -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch
+[1.761s] symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/launch/sjtu_drone_bringup.launch.py -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/launch
+[1.761s] creating /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/rviz
+[1.761s] symbolically linking /home/seatech/projet_drone/build/sjtu_drone_bringup/rviz/rviz.rviz -> /home/seatech/projet_drone/install/sjtu_drone_bringup/share/sjtu_drone_bringup/rviz
+[1.818s] Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_bringup' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/sjtu_drone_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/sjtu_drone_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/sjtu_drone_bringup/build --no-deps symlink_data

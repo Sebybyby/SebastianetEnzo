@@ -1,0 +1,44 @@
+[1.373s] Invoking command in '/home/seatech/projet_drone/build/camera_control': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/seatech/projet_drone/build/camera_control/build
+[1.578s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.578s]   warnings.warn(
+[1.626s] running develop
+[1.950s] Removing /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera-control.egg-link (link to .)
+[1.990s] Invoked command in '/home/seatech/projet_drone/build/camera_control' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/seatech/projet_drone/build/camera_control/build
+[1.991s] Invoking command in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/camera_control build --build-base /home/seatech/projet_drone/build/camera_control/build install --record /home/seatech/projet_drone/build/camera_control/install.log --install-scripts $base/lib/camera_control --single-version-externally-managed install_data --force
+[2.229s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[2.229s]   warnings.warn(
+[2.237s] running egg_info
+[2.238s] writing ../../../build/camera_control/camera_control.egg-info/PKG-INFO
+[2.239s] writing dependency_links to ../../../build/camera_control/camera_control.egg-info/dependency_links.txt
+[2.240s] writing entry points to ../../../build/camera_control/camera_control.egg-info/entry_points.txt
+[2.241s] writing requirements to ../../../build/camera_control/camera_control.egg-info/requires.txt
+[2.243s] writing top-level names to ../../../build/camera_control/camera_control.egg-info/top_level.txt
+[2.252s] reading manifest file '../../../build/camera_control/camera_control.egg-info/SOURCES.txt'
+[2.253s] writing manifest file '../../../build/camera_control/camera_control.egg-info/SOURCES.txt'
+[2.253s] running build
+[2.253s] running build_py
+[2.253s] creating /home/seatech/projet_drone/build/camera_control/build
+[2.253s] creating /home/seatech/projet_drone/build/camera_control/build/lib
+[2.253s] creating /home/seatech/projet_drone/build/camera_control/build/lib/camera_control
+[2.253s] copying camera_control/__init__.py -> /home/seatech/projet_drone/build/camera_control/build/lib/camera_control
+[2.253s] copying camera_control/ibvs_control_PID.py -> /home/seatech/projet_drone/build/camera_control/build/lib/camera_control
+[2.253s] copying camera_control/ibvs_control_SMC.py -> /home/seatech/projet_drone/build/camera_control/build/lib/camera_control
+[2.257s] running install
+[2.258s] running install_lib
+[2.259s] creating /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control
+[2.260s] copying /home/seatech/projet_drone/build/camera_control/build/lib/camera_control/__init__.py -> /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control
+[2.263s] copying /home/seatech/projet_drone/build/camera_control/build/lib/camera_control/ibvs_control_PID.py -> /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control
+[2.263s] copying /home/seatech/projet_drone/build/camera_control/build/lib/camera_control/ibvs_control_SMC.py -> /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control
+[2.265s] byte-compiling /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control/__init__.py to __init__.cpython-310.pyc
+[2.266s] byte-compiling /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control/ibvs_control_PID.py to ibvs_control_PID.cpython-310.pyc
+[2.267s] byte-compiling /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control/ibvs_control_SMC.py to ibvs_control_SMC.cpython-310.pyc
+[2.268s] running install_data
+[2.268s] copying resource/camera_control -> /home/seatech/projet_drone/install/camera_control/share/ament_index/resource_index/packages
+[2.268s] copying package.xml -> /home/seatech/projet_drone/install/camera_control/share/camera_control
+[2.268s] running install_egg_info
+[2.270s] Copying ../../../build/camera_control/camera_control.egg-info to /home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages/camera_control-0.0.0-py3.10.egg-info
+[2.276s] running install_scripts
+[2.298s] Installing ibvs_pid script to /home/seatech/projet_drone/install/camera_control/lib/camera_control
+[2.298s] Installing ibvs_smc script to /home/seatech/projet_drone/install/camera_control/lib/camera_control
+[2.298s] writing list of installed files to '/home/seatech/projet_drone/build/camera_control/install.log'
+[2.319s] Invoked command in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/camera_control' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/camera_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/camera_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/camera_control build --build-base /home/seatech/projet_drone/build/camera_control/build install --record /home/seatech/projet_drone/build/camera_control/install.log --install-scripts $base/lib/camera_control --single-version-externally-managed install_data --force

@@ -1,0 +1,30 @@
+[0.744s] Invoking command in '/home/seatech/projet_drone/src/drone_square': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/drone_square build --build-base /home/seatech/projet_drone/build/drone_square/build install --record /home/seatech/projet_drone/build/drone_square/install.log --single-version-externally-managed install_data
+[0.943s] running egg_info
+[0.945s] writing ../../build/drone_square/drone_square.egg-info/PKG-INFO
+[0.946s] writing dependency_links to ../../build/drone_square/drone_square.egg-info/dependency_links.txt
+[0.946s] writing entry points to ../../build/drone_square/drone_square.egg-info/entry_points.txt
+[0.946s] writing requirements to ../../build/drone_square/drone_square.egg-info/requires.txt
+[0.946s] writing top-level names to ../../build/drone_square/drone_square.egg-info/top_level.txt
+[0.947s] reading manifest file '../../build/drone_square/drone_square.egg-info/SOURCES.txt'
+[0.948s] writing manifest file '../../build/drone_square/drone_square.egg-info/SOURCES.txt'
+[0.948s] running build
+[0.948s] running build_py
+[0.948s] copying drone_square/pylon_spawner.py -> /home/seatech/projet_drone/build/drone_square/build/lib/drone_square
+[0.949s] copying drone_square/square_flight.py -> /home/seatech/projet_drone/build/drone_square/build/lib/drone_square
+[0.949s] running install
+[0.949s] running install_lib
+[0.950s] copying /home/seatech/projet_drone/build/drone_square/build/lib/drone_square/pylon_spawner.py -> /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square
+[0.950s] copying /home/seatech/projet_drone/build/drone_square/build/lib/drone_square/square_flight.py -> /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square
+[0.951s] byte-compiling /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square/pylon_spawner.py to pylon_spawner.cpython-310.pyc
+[0.952s] byte-compiling /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square/square_flight.py to square_flight.cpython-310.pyc
+[0.954s] running install_data
+[0.954s] running install_egg_info
+[0.956s] removing '/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square-0.0.0-py3.10.egg-info' (and everything under it)
+[0.957s] Copying ../../build/drone_square/drone_square.egg-info to /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square-0.0.0-py3.10.egg-info
+[0.957s] running install_scripts
+[0.976s] Installing orange_mission script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[0.976s] Installing pylon_spawner script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[0.976s] Installing red_stop script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[0.976s] Installing square_flight script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[0.977s] writing list of installed files to '/home/seatech/projet_drone/build/drone_square/install.log'
+[0.999s] Invoked command in '/home/seatech/projet_drone/src/drone_square' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/drone_square build --build-base /home/seatech/projet_drone/build/drone_square/build install --record /home/seatech/projet_drone/build/drone_square/install.log --single-version-externally-managed install_data

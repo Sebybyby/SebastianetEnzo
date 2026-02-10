@@ -1,0 +1,49 @@
+[1.363s] Invoking command in '/home/seatech/projet_drone/build/image_subscriber': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/seatech/projet_drone/build/image_subscriber/build
+[1.571s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.571s]   warnings.warn(
+[1.598s] running develop
+[1.828s] Removing /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image-subscriber.egg-link (link to .)
+[1.868s] Invoked command in '/home/seatech/projet_drone/build/image_subscriber' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/seatech/projet_drone/build/image_subscriber/build
+[1.869s] Invoking command in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/image_subscriber build --build-base /home/seatech/projet_drone/build/image_subscriber/build install --record /home/seatech/projet_drone/build/image_subscriber/install.log --install-scripts $base/lib/image_subscriber --single-version-externally-managed install_data --force
+[2.113s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[2.113s]   warnings.warn(
+[2.125s] running egg_info
+[2.125s] writing ../../../build/image_subscriber/image_subscriber.egg-info/PKG-INFO
+[2.126s] writing dependency_links to ../../../build/image_subscriber/image_subscriber.egg-info/dependency_links.txt
+[2.126s] writing entry points to ../../../build/image_subscriber/image_subscriber.egg-info/entry_points.txt
+[2.126s] writing requirements to ../../../build/image_subscriber/image_subscriber.egg-info/requires.txt
+[2.127s] writing top-level names to ../../../build/image_subscriber/image_subscriber.egg-info/top_level.txt
+[2.133s] reading manifest file '../../../build/image_subscriber/image_subscriber.egg-info/SOURCES.txt'
+[2.133s] writing manifest file '../../../build/image_subscriber/image_subscriber.egg-info/SOURCES.txt'
+[2.133s] running build
+[2.134s] running build_py
+[2.134s] creating /home/seatech/projet_drone/build/image_subscriber/build
+[2.135s] creating /home/seatech/projet_drone/build/image_subscriber/build/lib
+[2.135s] creating /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber
+[2.135s] copying image_subscriber/image_display_node.py -> /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber
+[2.135s] copying image_subscriber/__init__.py -> /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber
+[2.135s] copying image_subscriber/image_pose_display_node.py -> /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber
+[2.135s] copying image_subscriber/image_poseoptical_display_node.py -> /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber
+[2.136s] running install
+[2.136s] running install_lib
+[2.136s] creating /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber
+[2.136s] copying /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber/image_display_node.py -> /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber
+[2.139s] copying /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber/__init__.py -> /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber
+[2.139s] copying /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber/image_pose_display_node.py -> /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber
+[2.140s] copying /home/seatech/projet_drone/build/image_subscriber/build/lib/image_subscriber/image_poseoptical_display_node.py -> /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber
+[2.148s] byte-compiling /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber/image_display_node.py to image_display_node.cpython-310.pyc
+[2.149s] byte-compiling /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber/__init__.py to __init__.cpython-310.pyc
+[2.149s] byte-compiling /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber/image_pose_display_node.py to image_pose_display_node.cpython-310.pyc
+[2.149s] byte-compiling /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber/image_poseoptical_display_node.py to image_poseoptical_display_node.cpython-310.pyc
+[2.149s] running install_data
+[2.149s] copying resource/image_subscriber -> /home/seatech/projet_drone/install/image_subscriber/share/ament_index/resource_index/packages
+[2.149s] copying package.xml -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber
+[2.150s] copying launch/image_launch.py -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/launch
+[2.150s] copying launch/image_launch.xml -> /home/seatech/projet_drone/install/image_subscriber/share/image_subscriber/launch
+[2.150s] running install_egg_info
+[2.150s] Copying ../../../build/image_subscriber/image_subscriber.egg-info to /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image_subscriber-0.0.0-py3.10.egg-info
+[2.150s] running install_scripts
+[2.159s] Installing image_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber
+[2.159s] Installing pose_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber
+[2.160s] writing list of installed files to '/home/seatech/projet_drone/build/image_subscriber/install.log'
+[2.188s] Invoked command in '/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/image_subscriber' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/image_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/image_subscriber build --build-base /home/seatech/projet_drone/build/image_subscriber/build install --record /home/seatech/projet_drone/build/image_subscriber/install.log --install-scripts $base/lib/image_subscriber --single-version-externally-managed install_data --force

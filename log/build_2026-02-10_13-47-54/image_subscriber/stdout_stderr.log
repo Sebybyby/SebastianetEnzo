@@ -1,0 +1,18 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+  warnings.warn(
+running develop
+running egg_info
+writing image_subscriber.egg-info/PKG-INFO
+writing dependency_links to image_subscriber.egg-info/dependency_links.txt
+writing entry points to image_subscriber.egg-info/entry_points.txt
+writing requirements to image_subscriber.egg-info/requires.txt
+writing top-level names to image_subscriber.egg-info/top_level.txt
+reading manifest file 'image_subscriber.egg-info/SOURCES.txt'
+writing manifest file 'image_subscriber.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/seatech/projet_drone/install/image_subscriber/lib/python3.10/site-packages/image-subscriber.egg-link (link to .)
+Installing image_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber
+Installing pose_display script to /home/seatech/projet_drone/install/image_subscriber/lib/image_subscriber
+
+Installed /home/seatech/projet_drone/build/image_subscriber
+running symlink_data

@@ -1,0 +1,19 @@
+running develop
+running egg_info
+writing drone_square.egg-info/PKG-INFO
+writing dependency_links to drone_square.egg-info/dependency_links.txt
+writing entry points to drone_square.egg-info/entry_points.txt
+writing requirements to drone_square.egg-info/requires.txt
+writing top-level names to drone_square.egg-info/top_level.txt
+reading manifest file 'drone_square.egg-info/SOURCES.txt'
+writing manifest file 'drone_square.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone-square.egg-link (link to .)
+Installing orange_mission script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+Installing red_stop script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+Installing square_flight script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+
+Installed /home/seatech/projet_drone/build/drone_square
+running symlink_data
+symbolically linking /home/seatech/projet_drone/build/drone_square/resource/drone_square -> /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index/packages
+symbolically linking /home/seatech/projet_drone/build/drone_square/package.xml -> /home/seatech/projet_drone/install/drone_square/share/drone_square

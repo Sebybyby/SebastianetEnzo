@@ -1,0 +1,1 @@
+/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/include/plugin_drone.h

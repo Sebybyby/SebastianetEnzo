@@ -1,0 +1,169 @@
+[0.035s] Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seatech/projet_drone/install/sjtu_drone_description
+[0.228s] -- The C compiler identification is GNU 11.4.0
+[0.426s] -- The CXX compiler identification is GNU 11.4.0
+[0.453s] -- Detecting C compiler ABI info
+[0.555s] -- Detecting C compiler ABI info - done
+[0.561s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.562s] -- Detecting C compile features
+[0.564s] -- Detecting C compile features - done
+[0.569s] -- Detecting CXX compiler ABI info
+[0.669s] -- Detecting CXX compiler ABI info - done
+[0.677s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.678s] -- Detecting CXX compile features
+[0.678s] -- Detecting CXX compile features - done
+[0.689s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[0.689s] -- Checking for module 'OGRE'
+[0.708s] --   Found OGRE, version 1.9.0
+[0.758s] -- Checking for module 'OGRE-Terrain'
+[0.780s] --   Found OGRE-Terrain, version 1.9.0
+[0.838s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.993s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.083s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.160s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.187s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[1.276s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.287s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.305s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.337s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.373s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.459s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.465s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.610s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.637s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.682s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.702s] -- Looking for pthread.h
+[1.843s] -- Looking for pthread.h - found
+[1.843s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.922s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.923s] -- Found Threads: TRUE  
+[2.035s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[2.053s] -- Checking for module 'bullet>=2.82'
+[2.071s] --   Found bullet, version 3.05
+[2.211s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[2.278s] -- Found assimp: /usr/include (found version "5.2.0") 
+[2.338s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[2.386s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[2.442s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[2.449s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.469s] -- Searching for dependencies of ignition-math6
+[2.474s] -- Looking for OGRE...
+[2.474s] -- OGRE_PREFIX_WATCH changed.
+[2.480s] -- Checking for module 'OGRE'
+[2.496s] --   Found OGRE, version 1.9.0
+[2.541s] -- Found Ogre Ghadamon (1.9.0)
+[2.555s] -- Looking for OGRE_Paging...
+[2.562s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[2.562s] -- Looking for OGRE_Terrain...
+[2.566s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[2.566s] -- Looking for OGRE_Property...
+[2.572s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[2.572s] -- Looking for OGRE_RTShaderSystem...
+[2.579s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[2.579s] -- Looking for OGRE_Volume...
+[2.586s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[2.586s] -- Looking for OGRE_Overlay...
+[2.591s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[2.682s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.685s] -- Looking for ignition-transport8 -- found version 8.2.1
+[2.686s] -- Searching for dependencies of ignition-transport8
+[2.707s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[2.716s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[2.723s] -- Checking for module 'libzmq >= 4'
+[2.749s] --   Found libzmq , version 4.3.4
+[2.798s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[2.808s] -- Checking for module 'uuid'
+[2.826s] --   Found uuid, version 2.37.2
+[2.871s] -- Found UUID: TRUE  
+[2.875s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.876s] -- Searching for dependencies of ignition-msgs5
+[2.893s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.899s] -- Checking for module 'tinyxml2'
+[2.917s] --   Found tinyxml2, version 9.0.0
+[2.974s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.980s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.980s] -- Searching for dependencies of ignition-common3
+[2.981s] -- Looking for dlfcn.h - found
+[2.982s] -- Looking for libdl - found
+[2.983s] -- Found DL: TRUE  
+[2.997s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[2.999s] -- Searching for <ignition-common3> component [graphics]
+[3.002s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[3.003s] -- Searching for dependencies of ignition-common3-graphics
+[3.003s] -- Looking for ignition-math6 -- found version 6.15.1
+[3.009s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[3.009s] -- Searching for dependencies of ignition-fuel_tools4
+[3.117s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[3.129s] -- Checking for module 'jsoncpp'
+[3.146s] --   Found jsoncpp, version 1.9.5
+[3.194s] -- Found JSONCPP: TRUE  
+[3.202s] -- Checking for module 'libzip'
+[3.219s] --   Found libzip, version 1.7.3
+[3.260s] -- Found ZIP: TRUE  
+[3.261s] -- Looking for ignition-common3 -- found version 3.14.0
+[3.261s] -- Looking for ignition-math6 -- found version 6.15.1
+[3.262s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[3.269s] -- Gazebo version: 11.10
+[3.270s] -- Checking for module 'tbb'
+[3.287s] --   Found tbb, version 2021.5.0
+[3.338s] -- Found gazebo_plugins: 3.9.0 (/opt/ros/humble/share/gazebo_plugins/cmake)
+[3.450s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.495s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.596s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.597s] -- Configured cppcheck include dirs: /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/include;$<BUILD_INTERFACE:/home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/include>
+[3.597s] -- Configured cppcheck exclude dirs and/or files: 
+[3.600s] -- Added test 'lint_cmake' to check CMake code style
+[3.603s] -- Added test 'uncrustify' to check C / C++ code style
+[3.603s] -- Configured uncrustify additional arguments: 
+[3.604s] -- Added test 'xmllint' to check XML markup files
+[3.613s] -- Configuring done
+[3.851s] -- Generating done
+[3.857s] -- Build files have been written to: /home/seatech/projet_drone/build/sjtu_drone_description
+[3.870s] Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/seatech/projet_drone/install/sjtu_drone_description
+[3.871s] Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seatech/projet_drone/build/sjtu_drone_description -- -j4 -l4
+[3.937s] [ 33%] [32mBuilding CXX object CMakeFiles/plugin_drone.dir/src/plugin_drone.cpp.o[0m
+[3.940s] [ 66%] [32mBuilding CXX object CMakeFiles/plugin_drone.dir/src/pid_controller.cpp.o[0m
+[38.174s] [100%] [32m[1mLinking CXX shared library /home/seatech/projet_drone/src/EE234899-Quadcopter-Gazebo-VisualServoing/sjtu_drone_description/plugins/libplugin_drone.so[0m
+[40.186s] [100%] Built target plugin_drone
+[40.199s] Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/seatech/projet_drone/build/sjtu_drone_description -- -j4 -l4
+[40.209s] Invoking command in '/home/seatech/projet_drone/build/sjtu_drone_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seatech/projet_drone/build/sjtu_drone_description
+[40.217s] -- Install configuration: ""
+[40.217s] -- Execute custom install script
+[40.218s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/include/pid_controller.h
+[40.227s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/include/plugin_drone.h
+[40.235s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/library_path.sh
+[40.244s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/library_path.dsv
+[40.254s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/database.config
+[40.262s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/model.config
+[40.276s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/quadrotor_4.dae
+[40.287s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/quadrotor_4.stl
+[40.296s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/models/sjtu_drone/sjtu_drone.sdf
+[40.309s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/urdf/sjtu_drone.urdf
+[40.323s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/urdf/sjtu_drone.urdf.xacro
+[40.335s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/playground.world
+[40.343s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario1_3.world
+[40.353s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario2.world
+[40.362s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/skenario3_2.world
+[40.371s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/worlds/small_city.world
+[40.380s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/package_run_dependencies/sjtu_drone_description
+[40.391s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/parent_prefix_path/sjtu_drone_description
+[40.401s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/ament_prefix_path.sh
+[40.410s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/ament_prefix_path.dsv
+[40.419s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/path.sh
+[40.429s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/environment/path.dsv
+[40.438s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.bash
+[40.449s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.sh
+[40.459s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.zsh
+[40.472s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/local_setup.dsv
+[40.483s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.dsv
+[40.493s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/ament_index/resource_index/packages/sjtu_drone_description
+[40.503s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_include_directories-extras.cmake
+[40.512s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_libraries-extras.cmake
+[40.522s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/ament_cmake_export_targets-extras.cmake
+[40.531s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/sjtu_drone_descriptionConfig.cmake
+[40.539s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/sjtu_drone_descriptionConfig-version.cmake
+[40.549s] -- Symlinking: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/package.xml
+[40.557s] -- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/lib/libplugin_drone.so
+[40.571s] -- Set runtime path of "/home/seatech/projet_drone/install/sjtu_drone_description/lib/libplugin_drone.so" to ""
+[40.571s] -- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/export_sjtu_drone_descriptionExport.cmake
+[40.572s] -- Installing: /home/seatech/projet_drone/install/sjtu_drone_description/share/sjtu_drone_description/cmake/export_sjtu_drone_descriptionExport-noconfig.cmake
+[40.575s] Invoked command in '/home/seatech/projet_drone/build/sjtu_drone_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/seatech/projet_drone/build/sjtu_drone_description

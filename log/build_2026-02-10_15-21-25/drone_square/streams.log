@@ -1,0 +1,34 @@
+[0.993s] Invoking command in '/home/seatech/projet_drone/src/drone_square': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/drone_square build --build-base /home/seatech/projet_drone/build/drone_square/build install --record /home/seatech/projet_drone/build/drone_square/install.log --single-version-externally-managed install_data
+[1.231s] running egg_info
+[1.232s] writing ../../build/drone_square/drone_square.egg-info/PKG-INFO
+[1.239s] writing dependency_links to ../../build/drone_square/drone_square.egg-info/dependency_links.txt
+[1.245s] writing entry points to ../../build/drone_square/drone_square.egg-info/entry_points.txt
+[1.245s] writing requirements to ../../build/drone_square/drone_square.egg-info/requires.txt
+[1.246s] writing top-level names to ../../build/drone_square/drone_square.egg-info/top_level.txt
+[1.250s] reading manifest file '../../build/drone_square/drone_square.egg-info/SOURCES.txt'
+[1.258s] writing manifest file '../../build/drone_square/drone_square.egg-info/SOURCES.txt'
+[1.271s] running build
+[1.271s] running build_py
+[1.271s] copying drone_square/takeoff_once.py -> /home/seatech/projet_drone/build/drone_square/build/lib/drone_square
+[1.271s] copying drone_square/square_flight.py -> /home/seatech/projet_drone/build/drone_square/build/lib/drone_square
+[1.271s] running install
+[1.275s] running install_lib
+[1.278s] copying /home/seatech/projet_drone/build/drone_square/build/lib/drone_square/takeoff_once.py -> /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square
+[1.279s] copying /home/seatech/projet_drone/build/drone_square/build/lib/drone_square/square_flight.py -> /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square
+[1.280s] byte-compiling /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square/takeoff_once.py to takeoff_once.cpython-310.pyc
+[1.281s] byte-compiling /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square/square_flight.py to square_flight.cpython-310.pyc
+[1.285s] running install_data
+[1.286s] copying launch/square_with_pylons.launch.py -> /home/seatech/projet_drone/install/drone_square/share/drone_square/launch
+[1.286s] running install_egg_info
+[1.288s] removing '/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square-0.0.0-py3.10.egg-info' (and everything under it)
+[1.289s] Copying ../../build/drone_square/drone_square.egg-info to /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone_square-0.0.0-py3.10.egg-info
+[1.290s] running install_scripts
+[1.316s] Installing box_spawner script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.316s] Installing landing_indicator script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.317s] Installing orange_mission script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.317s] Installing pylon_spawner script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.319s] Installing red_stop script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.319s] Installing square_flight script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.319s] Installing takeoff_once script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.319s] writing list of installed files to '/home/seatech/projet_drone/build/drone_square/install.log'
+[1.343s] Invoked command in '/home/seatech/projet_drone/src/drone_square' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/drone_square build --build-base /home/seatech/projet_drone/build/drone_square/build install --record /home/seatech/projet_drone/build/drone_square/install.log --single-version-externally-managed install_data

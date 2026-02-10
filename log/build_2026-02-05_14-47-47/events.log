@@ -1,0 +1,7 @@
+[0.000000] (-) TimerEvent: {}
+[0.005574] (-) JobUnselected: {'identifier': 'camera_control'}
+[0.005676] (-) JobUnselected: {'identifier': 'drone_square'}
+[0.005793] (-) JobUnselected: {'identifier': 'image_subscriber'}
+[0.005818] (-) JobUnselected: {'identifier': 'sjtu_drone_bringup'}
+[0.005836] (-) JobUnselected: {'identifier': 'sjtu_drone_description'}
+[0.005852] (-) EventReactorShutdown: {}

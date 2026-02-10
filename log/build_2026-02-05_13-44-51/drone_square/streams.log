@@ -1,0 +1,25 @@
+[1.298s] Invoking command in '/home/seatech/projet_drone/build/drone_square': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/drone_square/build --no-deps symlink_data
+[1.568s] running develop
+[1.707s] running egg_info
+[1.708s] creating drone_square.egg-info
+[1.708s] writing drone_square.egg-info/PKG-INFO
+[1.708s] writing dependency_links to drone_square.egg-info/dependency_links.txt
+[1.709s] writing entry points to drone_square.egg-info/entry_points.txt
+[1.710s] writing requirements to drone_square.egg-info/requires.txt
+[1.711s] writing top-level names to drone_square.egg-info/top_level.txt
+[1.711s] writing manifest file 'drone_square.egg-info/SOURCES.txt'
+[1.713s] reading manifest file 'drone_square.egg-info/SOURCES.txt'
+[1.714s] writing manifest file 'drone_square.egg-info/SOURCES.txt'
+[1.715s] running build_ext
+[1.716s] Creating /home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages/drone-square.egg-link (link to .)
+[1.719s] Installing red_stop script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.720s] Installing square_flight script to /home/seatech/projet_drone/install/drone_square/lib/drone_square
+[1.720s] 
+[1.720s] Installed /home/seatech/projet_drone/build/drone_square
+[1.721s] running symlink_data
+[1.721s] creating /home/seatech/projet_drone/install/drone_square/share/ament_index
+[1.721s] creating /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index
+[1.722s] creating /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index/packages
+[1.722s] symbolically linking /home/seatech/projet_drone/build/drone_square/resource/drone_square -> /home/seatech/projet_drone/install/drone_square/share/ament_index/resource_index/packages
+[1.722s] symbolically linking /home/seatech/projet_drone/build/drone_square/package.xml -> /home/seatech/projet_drone/install/drone_square/share/drone_square
+[1.812s] Invoked command in '/home/seatech/projet_drone/build/drone_square' returned '0': PYTHONPATH=/home/seatech/projet_drone/build/drone_square/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/seatech/projet_drone/install/drone_square/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/seatech/projet_drone/build/drone_square/build --no-deps symlink_data
